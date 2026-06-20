@@ -1,0 +1,10 @@
+1. make the new repository
+2. clone the data on your file
+3. intiate the git 
+4. import the dataset
+5. import the library
+6. check the dataframe 
+   -check for  null value if yes then remove  in(Income)
+   -check for duplicated value if yes then remove
+   -find the size of the data  that is (2216,9)
+   -find the data info
