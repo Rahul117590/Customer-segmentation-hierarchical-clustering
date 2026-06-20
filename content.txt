@@ -16,4 +16,7 @@
 11. then apply the agglomerativeClustering in the dataset
 12. then apply the pca for better ploting the data into the graph 
 12. profile each cluster 
+13. git add all the data 
+13. git commit all the changes 
+14. push all the data into main origin 
 
