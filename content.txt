@@ -8,3 +8,12 @@
    -check for duplicated value if yes then remove
    -find the size of the data  that is (2216,9)
    -find the data info
+   -find the short description of the data
+7. remove the unwanted columne
+8. change the catogerical columne into numerical columne by simply replacing them or simple using one hot incoder
+9. now feature scalling do to  allow all the data into one scale by using StandardScaler 
+10. then import the dendogram and plot the dendrogram 
+11. then apply the agglomerativeClustering in the dataset
+12. then apply the pca for better ploting the data into the graph 
+12. profile each cluster 
+
